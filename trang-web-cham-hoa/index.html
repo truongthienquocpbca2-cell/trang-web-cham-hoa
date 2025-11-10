@@ -1,0 +1,889 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bí Quyết Chăm Sóc Hoa Tươi Tốt</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="stylesheet" href="css/style.css"> 
+
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="bg-emerald-500 text-white shadow-lg">
+        <div class="container mx-auto p-6 flex justify-between items-center">
+            <h1 class="text-3xl font-bold tracking-wider">CHĂM SÓC HOA</h1>
+            <nav class="hidden md:block">
+                <a href="#tips" class="mx-3 hover:text-emerald-100 transition duration-300">Bí Quyết</a>
+                <a href="#special-care" class="mx-3 hover:text-emerald-100 transition duration-300">Hoa Đặc Trưng</a>
+                <a href="#tools" class="mx-3 hover:text-emerald-100 transition duration-300">Công Cụ</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content Section -->
+    <main class="container mx-auto p-4 md:p-8 space-y-12" id="tips">
+
+        <!-- Banner Chào Mừng -->
+        <section class="text-center bg-white p-8 md:p-12 rounded-2xl flower-card bg-center bg-cover" style="background-image: url('https://chatgpt.com/backend-api/estuary/content?id=file_00000000dde0720685e777d639f60b08&ts=489653&p=fs&cid=1&sig=adabcbeb10c9fa9429e1cf66913b70e640dd2f5d378c348cba86422e10c79ad5&v=0')">
+            <h2 class="text-4xl md:text-5xl font-semibold mb-3 text-green-600">Chăm Sóc Tình Yêu Hoa           </h2>
+            <p class="text-xl text-emerald-700 font-medium">
+                Khám phá các mẹo và thủ thuật đơn giản để giữ cho khu vườn và hoa của bạn luôn rạng rỡ.
+            </p>
+        </section>
+
+        <!-- Hướng Dẫn Chung (Accordion/Card Layout) -->
+        <section class="grid md:grid-cols-3 gap-6" id="guide">
+
+            <!-- Card 1: Tưới Nước Đúng Cách -->
+            <div class="flower-card bg-white p-6 rounded-xl border border-emerald-100">
+                <div class="text-4xl text-blue-500 mb-4">💧</div>
+                <h3 class="text-2xl font-semibold mb-3 text-emerald-600">Tưới Nước Đúng Cách</h3>
+                <p class="text-gray-600 mb-4">Lượng nước là yếu tố sống còn. Tưới quá nhiều hoặc quá ít đều gây hại.</p>
+                <button onclick="toggleDetails('watering')" class="w-full bg-emerald-100 text-emerald-700 py-2 rounded-lg font-medium hover:bg-emerald-200 transition duration-300 focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:ring-opacity-50">
+                    Xem Chi Tiết
+                </button>
+                <div id="watering-content" class="accordion-content mt-4 border-t pt-4 border-emerald-500/30">
+                    <ul class="text-gray-700 space-y-2 list-disc pl-5">
+                        <li>Kiểm tra độ ẩm đất bằng ngón tay. Chỉ tưới khi lớp đất mặt khô.</li>
+                        <li>Nên tưới vào buổi sáng sớm, tránh tưới buổi trưa hoặc tối muộn.</li>
+                        <li>Tưới trực tiếp vào gốc, tránh làm ướt lá và hoa để ngăn ngừa nấm mốc.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Card 2: Ánh Sáng Lý Tưởng -->
+            <div class="flower-card bg-white p-6 rounded-xl border border-emerald-100">
+                <div class="text-4xl text-yellow-500 mb-4">☀️</div>
+                <h3 class="text-2xl font-semibold mb-3 text-emerald-600">Ánh Sáng Lý Tưởng</h3>
+                <p class="text-gray-600 mb-4">Mỗi loài hoa có nhu cầu ánh sáng khác nhau. Hãy tìm hiểu kỹ lưỡng!</p>
+                <button onclick="toggleDetails('light')" class="w-full bg-emerald-100 text-emerald-700 py-2 rounded-lg font-medium hover:bg-emerald-200 transition duration-300 focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:ring-opacity-50">
+                    Xem Chi Tiết
+                </button>
+                <div id="light-content" class="accordion-content mt-4 border-t pt-4 border-emerald-500/30">
+                    <ul class="text-gray-700 space-y-2 list-disc pl-5">
+                        <li>**Ánh sáng trực tiếp:** Thích hợp cho hoa hồng, dâm bụt (cần 6+ giờ/ngày).</li>
+                        <li>**Ánh sáng gián tiếp:** Phù hợp với hoa lan, vạn niên thanh (nắng nhẹ, bóng râm).</li>
+                        <li>Xoay chậu định kỳ để cây phát triển đồng đều.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Card 3: Đất và Dinh Dưỡng -->
+            <div class="flower-card bg-white p-6 rounded-xl border border-emerald-100">
+                <div class="text-4xl text-amber-600 mb-4">🌱</div>
+                <h3 class="text-2xl font-semibold mb-3 text-emerald-600">Đất và Dinh Dưỡng</h3>
+                <p class="text-gray-600 mb-4">Đất tốt cung cấp nền tảng vững chắc cho sự phát triển khỏe mạnh.</p>
+                <button onclick="toggleDetails('soil')" class="w-full bg-emerald-100 text-emerald-700 py-2 rounded-lg font-medium hover:bg-emerald-200 transition duration-300 focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:ring-opacity-50">
+                    Xem Chi Tiết
+                </button>
+                <div id="soil-content" class="accordion-content mt-4 border-t pt-4 border-emerald-500/30">
+                    <ul class="text-gray-700 space-y-2 list-disc pl-5">
+                        <li>Sử dụng đất tơi xốp, giàu chất hữu cơ và thoát nước tốt.</li>
+                        <li>Bón phân định kỳ (2-4 tuần/lần) trong mùa sinh trưởng.</li>
+                        <li>Ưu tiên phân bón cân bằng (NPK) và bổ sung vi lượng khi cần.</li>
+                    </ul>
+                </div>
+            </div>
+
+        </section>
+        
+        <!-- Thanh Tìm Kiếm -->
+        <section class="mb-8 p-4 bg-white rounded-xl shadow-lg border-2 border-emerald-300/50">
+            <div class="text-4xl text-blue-500 mb-4">🔍</div>
+            <label for="flower-search" class="sr-only">Tìm kiếm hoa</label>
+            <input type="text" id="flower-search" placeholder="Tìm kiếm tên hoa (Ví dụ: Sen, Mai, Cúc, Oải Hương, Thủy Tiên...)" 
+                   class="w-full p-4 text-lg border-2 border-gray-200 rounded-lg focus:ring-emerald-500 focus:border-emerald-500 transition duration-200" 
+                   onkeyup="filterFlowers()">
+        </section>
+
+        <!-- Hướng Dẫn Chăm Sóc Hoa Đặc Trưng -->
+        <section class="space-y-6" id="special-care">
+            <h2 class="text-3xl font-bold mb-4 text-emerald-700 text-center pt-6">
+                Hướng Dẫn Chăm Sóc Hoa Đặc Trưng
+            </h2>
+            <div class="grid md:grid-cols-3 gap-6">
+            
+                <!-- Card 4: Chăm Sóc Hoa Hồng 🌹 (Visible by default) -->
+                <div class="flower-card bg-pink-50 p-6 rounded-xl border border-pink-200">
+                    <div class="text-4xl text-red-500 mb-4">🌹</div>
+                    <h3 class="text-2xl font-semibold mb-3 text-red-600">Chăm Sóc Hoa Hồng</h3>
+                    <p class="text-gray-600 mb-4">Hoa Hồng (Rose) cần sự chăm sóc tỉ mỉ để ra hoa đẹp và lặp lại.</p>
+                    <button onclick="toggleDetails('rose')" class="w-full bg-pink-100 text-red-700 py-2 rounded-lg font-medium hover:bg-pink-200 transition duration-300 focus:outline-none focus:ring-2 focus:ring-red-500 focus:ring-opacity-50">
+                        Xem Chi Tiết
+                    </button>
+                    <div id="rose-content" class="accordion-content mt-4 border-t pt-4 border-pink-500/30">
+                        <ul class="text-gray-700 space-y-2 list-disc pl-5">
+                            <li>**Ánh sáng:** Tối thiểu 6-8 giờ nắng trực tiếp mỗi ngày.</li>
+                            <li>**Tưới nước:** Tưới đẫm vào gốc vào sáng sớm, tránh để nước đọng trên lá.</li>
+                            <li>**Cắt tỉa:** Cắt tỉa tạo tán vào mùa nghỉ và cắt bỏ hoa tàn sau mỗi đợt nở.</li>
+                            <li>**Phân bón:** Ưu tiên phân bón có hàm lượng Kali (K) cao khi cây ra nụ.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 5: Chăm Sóc Hoa Lan 🌸 (Visible by default) -->
+                <div class="flower-card bg-purple-50 p-6 rounded-xl border border-purple-200">
+                    <div class="text-4xl text-purple-500 mb-4">💮</div>
+                    <h3 class="text-2xl font-semibold mb-3 text-purple-600">Chăm Sóc Hoa Lan</h3>
+                    <p class="text-gray-600 mb-4">Hoa Lan (Orchid) thích môi trường ẩm nhưng thoáng khí và ánh sáng gián tiếp.</p>
+                    <button onclick="toggleDetails('orchid')" class="w-full bg-purple-100 text-purple-700 py-2 rounded-lg font-medium hover:bg-purple-200 transition duration-300 focus:outline-none focus:ring-2 focus:ring-purple-500 focus:ring-opacity-50">
+                        Xem Chi Tiết
+                    </button>
+                    <div id="orchid-content" class="accordion-content mt-4 border-t pt-4 border-purple-500/30">
+                        <ul class="text-gray-700 space-y-2 list-disc pl-5">
+                            <li>**Ánh sáng:** Ánh sáng tán xạ, tránh ánh nắng trực tiếp gay gắt.</li>
+                            <li>**Tưới nước:** Áp dụng nguyên tắc "Khô rồi mới tưới". Tưới bằng cách ngâm chậu hoặc xịt sương.</li>
+                            <li>**Giá thể:** Sử dụng vỏ thông, than củi hoặc dớn để đảm bảo sự thoát nước và thông thoáng tuyệt đối.</li>
+                            <li>**Độ ẩm:** Cần độ ẩm cao (50-70%).</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 6: Chăm Sóc Hoa Tulip 🌷 (Visible by default) -->
+                <div class="flower-card bg-yellow-50 p-6 rounded-xl border border-yellow-200">
+                    <div class="text-4xl text-pink-500 mb-4">🌷</div>
+                    <h3 class="text-2xl font-semibold mb-3 text-yellow-700">Chăm Sóc Hoa Tulip</h3>
+                    <p class="text-gray-600 mb-4">Hoa Tulip (Tulipa) thích khí hậu mát mẻ và cần chu kỳ nghỉ đông rõ rệt.</p>
+                    <button onclick="toggleDetails('tulip')" class="w-full bg-yellow-100 text-yellow-700 py-2 rounded-lg font-medium hover:bg-yellow-200 transition duration-300 focus:outline-none focus:ring-2 focus:ring-yellow-500 focus:ring-opacity-50">
+                        Xem Chi Tiết
+                    </button>
+                    <div id="tulip-content" class="accordion-content mt-4 border-t pt-4 border-yellow-500/30">
+                        <ul class="text-gray-700 space-y-2 list-disc pl-5">
+                            <li>**Ánh sáng:** Cần ánh sáng mặt trời đầy đủ (6+ giờ) hoặc bán phần.</li>
+                            <li>**Nhiệt độ:** Phát triển tốt nhất trong môi trường mát mẻ (ban đêm dưới 13°C).</li>
+                            <li>**Đất:** Cần đất thoát nước cực tốt, tránh úng nước tuyệt đối.</li>
+                            <li>**Sau khi ra hoa:** Cắt bỏ hoa tàn, giữ lá cho đến khi chúng ngả vàng tự nhiên (để nuôi dưỡng củ).</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Card 7: Chăm Sóc Hoa Hướng Dương 🌻 (Visible by default) -->
+                <div class="flower-card bg-amber-50 p-6 rounded-xl border border-amber-200">
+                    <div class="text-4xl text-amber-500 mb-4">🌻</div>
+                    <h3 class="text-2xl font-semibold mb-3 text-amber-700">Chăm Sóc Hoa Hướng Dương</h3>
+                    <p class="text-gray-600 mb-4">Hoa Hướng Dương (Sunflower) mang lại niềm vui, cần nhiều nắng và nước.</p>
+                    <button onclick="toggleDetails('sunflower')" class="w-full bg-amber-100 text-amber-700 py-2 rounded-lg font-medium hover:bg-amber-200 transition duration-300 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:ring-opacity-50">
+                        Xem Chi Tiết
+                    </button>
+                    <div id="sunflower-content" class="accordion-content mt-4 border-t pt-4 border-amber-500/30">
+                        <ul class="text-gray-700 space-y-2 list-disc pl-5">
+                            <li>**Ánh sáng:** Cần ít nhất 6-8 giờ nắng trực tiếp hàng ngày.</li>
+                            <li>**Tưới nước:** Tưới đẫm và sâu, đặc biệt khi cây còn nhỏ và trong thời kỳ ra hoa.</li>
+                            <li>**Đất:** Ưa đất giàu dinh dưỡng, thoát nước tốt và hơi kiềm.</li>
+                            <li>**Phân bón:** Bón phân NPK cân bằng; hạn chế phân bón có hàm lượng Nito quá cao.</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Card 8: Chăm Sóc Hoa Sen 🪷 (Visible by default) -->
+                <div class="flower-card bg-blue-50 p-6 rounded-xl border border-blue-200">
+                    <div class="text-4xl text-blue-500 mb-4">✿</div>
+                    <h3 class="text-2xl font-semibold mb-3 text-blue-700">Chăm Sóc Hoa Sen</h3>
+                    <p class="text-gray-600 mb-4">Hoa Sen (Lotus) cần môi trường nước tĩnh, nhiều nắng và dinh dưỡng dồi dào.</p>
+                    <button onclick="toggleDetails('lotus')" class="w-full bg-blue-100 text-blue-700 py-2 rounded-lg font-medium hover:bg-blue-200 transition duration-300 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-opacity-50">
+                        Xem Chi Tiết
+                    </button>
+                    <div id="lotus-content" class="accordion-content mt-4 border-t pt-4 border-blue-500/30">
+                        <ul class="text-gray-700 space-y-2 list-disc pl-5">
+                            <li>**Môi trường:** Cần bùn lầy, nhiều nước và không gian rộng cho rễ phát triển.</li>
+                            <li>**Ánh sáng:** Phải có nắng trực tiếp hoàn toàn (tối thiểu 8 giờ/ngày).</li>
+                            <li>**Dinh dưỡng:** Bón phân viên nén chuyên dụng cho sen, đặt sâu dưới lớp bùn để tránh làm đục nước.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 9: Chăm Sóc Hoa Mai 🌟 (Visible by default) -->
+                <div class="flower-card bg-yellow-100 p-6 rounded-xl border border-yellow-400">
+                    <div class="text-4xl text-yellow-600 mb-4">🌸</div>
+                    <h3 class="text-2xl font-semibold mb-3 text-yellow-800">Chăm Sóc Hoa Mai</h3>
+                    <p class="text-gray-600 mb-4">Hoa Mai (Apricot Blossom) là biểu tượng Tết, cần quy trình lặt lá đặc biệt.</p>
+                    <button onclick="toggleDetails('apricot')" class="w-full bg-yellow-200 text-yellow-700 py-2 rounded-lg font-medium hover:bg-yellow-300 transition duration-300 focus:outline-none focus:ring-2 focus:ring-yellow-500 focus:ring-opacity-50">
+                        Xem Chi Tiết
+                    </button>
+                    <div id="apricot-content" class="accordion-content mt-4 border-t pt-4 border-yellow-500/30">
+                        <ul class="text-gray-700 space-y-2 list-disc pl-5">
+                            <li>**Thời điểm:** Cần lặt lá vào cuối năm âm lịch để kích thích ra hoa đúng dịp Tết (thường khoảng 15-20 ngày trước Tết).</li>
+                            <li>**Nhiệt độ:** Nhiệt độ ấm áp (trên 25°C) thúc hoa nở nhanh; lạnh sẽ làm hoa nở chậm.</li>
+                            <li>**Giữ dáng:** Cắt tỉa định kỳ để tạo dáng cây bonsai đẹp và cân đối.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 10: Chăm Sóc Hoa Đào 🧧 (Visible by default) -->
+                <div class="flower-card bg-red-50 p-6 rounded-xl border border-red-200">
+                    <div class="text-4xl text-red-600 mb-4">🧧</div>
+                    <h3 class="text-2xl font-semibold mb-3 text-red-700">Chăm Sóc Hoa Đào</h3>
+                    <p class="text-gray-600 mb-4">Hoa Đào (Peach Blossom) cần giai đoạn lạnh để phân hóa mầm hoa và nở rộ.</p>
+                    <button onclick="toggleDetails('peach')" class="w-full bg-red-100 text-red-700 py-2 rounded-lg font-medium hover:bg-red-200 transition duration-300 focus:outline-none focus:ring-2 focus:ring-red-500 focus:ring-opacity-50">
+                        Xem Chi Tiết
+                    </button>
+                    <div id="peach-content" class="accordion-content mt-4 border-t pt-4 border-red-500/30">
+                        <ul class="text-gray-700 space-y-2 list-disc pl-5">
+                            <li>**Kích thích:** Hãm nước và tuốt lá trước Tết khoảng 2-3 tuần tùy thuộc vào điều kiện thời tiết.</li>
+                            <li>**Nhiệt độ:** Cần trải qua một mùa đông lạnh để ngủ đông, giúp hoa nở đều.</li>
+                            <li>**Bón phân:** Cần bón phân lân và kali trước khi cây vào giai đoạn tuốt lá.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 11: Chăm Sóc Cẩm Tú Cầu 💙 (Visible by default) -->
+                <div class="flower-card bg-indigo-50 p-6 rounded-xl border border-indigo-200">
+                    <div class="text-4xl text-indigo-500 mb-4">💙</div>
+                    <h3 class="text-2xl font-semibold mb-3 text-indigo-700">Chăm Sóc Cẩm Tú Cầu</h3>
+                    <p class="text-gray-600 mb-4">Cẩm Tú Cầu (Hydrangea) là loài hoa đổi màu theo độ pH của đất.</p>
+                    <button onclick="toggleDetails('hydrangea')" class="w-full bg-indigo-100 text-indigo-700 py-2 rounded-lg font-medium hover:bg-indigo-200 transition duration-300 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-opacity-50">
+                        Xem Chi Tiết
+                    </button>
+                    <div id="hydrangea-content" class="accordion-content mt-4 border-t pt-4 border-indigo-500/30">
+                        <ul class="text-gray-700 space-y-2 list-disc pl-5">
+                            <li>**Ánh sáng:** Ưa sáng bán phần, cần tránh nắng gắt buổi trưa, thích hợp nơi có bóng râm nhẹ.</li>
+                            <li>**Tưới nước:** Giữ đất ẩm liên tục, không để đất khô. Tưới nước hàng ngày vào mùa khô.</li>
+                            <li>**Màu hoa:** Thêm phèn chua vào đất để hoa chuyển sang màu xanh lam; thêm vôi để hoa có màu hồng/đỏ.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 12: Chăm Sóc Hoa Ly 🕊️ (Visible by default) -->
+                <div class="flower-card bg-gray-50 p-6 rounded-xl border border-gray-200">
+                    <div class="text-4xl text-gray-700 mb-4">🕊️</div>
+                    <h3 class="text-2xl font-semibold mb-3 text-gray-800">Chăm Sóc Hoa Ly</h3>
+                    <p class="text-gray-600 mb-4">Hoa Ly (Lily) là loài hoa thanh lịch, cần đất tơi xốp và thoát nước cực tốt.</p>
+                    <button onclick="toggleDetails('lily')" class="w-full bg-gray-100 text-gray-700 py-2 rounded-lg font-medium hover:bg-gray-200 transition duration-300 focus:outline-none focus:ring-2 focus:ring-gray-500 focus:ring-opacity-50">
+                        Xem Chi Tiết
+                    </button>
+                    <div id="lily-content" class="accordion-content mt-4 border-t pt-4 border-gray-500/30">
+                        <ul class="text-gray-700 space-y-2 list-disc pl-5">
+                            <li>**Trồng:** Trồng củ ở độ sâu gấp 3 lần kích thước củ, đảm bảo đầu củ hướng lên trên.</li>
+                            <li>**Tưới nước:** Tưới đều đặn, đặc biệt khi cây bắt đầu ra nụ, nhưng tránh làm ướt hoa và lá.</li>
+                            <li>**Hỗ trợ:** Đối với giống cao, cần cắm cọc đỡ kịp thời để cây không bị đổ ngã khi có gió.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- --- CÁC THẺ HOA ĐÃ CÓ (BỊ ẨN) --- -->
+                
+                <!-- Card 13: Cúc -->
+                <div class="flower-card bg-green-50 p-6 rounded-xl border border-green-200" style="display: none;">
+                    <div class="text-4xl text-green-500 mb-4">🌼</div>
+                    <h3 class="text-2xl font-semibold mb-3 text-green-700">Chăm Sóc Hoa Cúc</h3>
+                    <p class="text-gray-600 mb-4">Hoa Cúc (Chrysanthemum) cần ánh sáng đầy đủ và cắt tỉa thường xuyên.</p>
+                    <button onclick="toggleDetails('chrysanthemum')" class="w-full bg-green-100 text-green-700 py-2 rounded-lg font-medium hover:bg-green-200 transition duration-300 focus:outline-none focus:ring-2 focus:ring-green-500 focus:ring-opacity-50">
+                        Xem Chi Tiết
+                    </button>
+                    <div id="chrysanthemum-content" class="accordion-content mt-4 border-t pt-4 border-green-500/30">
+                        <ul class="text-gray-700 space-y-2 list-disc pl-5">
+                            <li>**Ánh sáng:** Cần nắng đầy đủ để cây ra nụ và nở hoa đẹp.</li>
+                            <li>**Cắt tỉa:** Bấm ngọn (pinch) khi cây còn nhỏ để kích thích phân nhánh và ra nhiều hoa hơn.</li>
+                            <li>**Tưới nước:** Giữ ẩm đất nhưng đảm bảo thoát nước tốt.</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Card 14: Huệ -->
+                <div class="flower-card bg-white p-6 rounded-xl border border-gray-200" style="display: none;">
+                    <div class="text-4xl text-pink-500 mb-4">🌸</div>
+                    <h3 class="text-2xl font-semibold mb-3 text-gray-800">Chăm Sóc Hoa Huệ</h3>
+                    <p class="text-gray-600 mb-4">Hoa Huệ (Tuberose) cần nhiều nắng và trồng từ củ.</p>
+                    <button onclick="toggleDetails('tuberose')" class="w-full bg-gray-100 text-gray-700 py-2 rounded-lg font-medium hover:bg-gray-200 transition duration-300 focus:outline-none focus:ring-2 focus:ring-gray-500 focus:ring-opacity-50">
+                        Xem Chi Tiết
+                    </button>
+                    <div id="tuberose-content" class="accordion-content mt-4 border-t pt-4 border-gray-500/30">
+                        <ul class="text-gray-700 space-y-2 list-disc pl-5">
+                            <li>**Ánh sáng:** Cần ít nhất 6-8 giờ nắng trực tiếp hàng ngày.</li>
+                            <li>**Đất:** Phải thoát nước tốt và giàu chất hữu cơ.</li>
+                            <li>**Tưới nước:** Tưới đẫm khi đất khô, đặc biệt trong giai đoạn ra hoa.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 15: Cẩm Chướng -->
+                <div class="flower-card bg-pink-50 p-6 rounded-xl border border-pink-200" style="display: none;">
+                    <div class="text-4xl text-red-400 mb-4">💖</div>
+                    <h3 class="text-2xl font-semibold mb-3 text-red-600">Chăm Sóc Cẩm Chướng</h3>
+                    <p class="text-gray-600 mb-4">Hoa Cẩm Chướng (Carnation) thích khí hậu mát mẻ và nhiều nắng.</p>
+                    <button onclick="toggleDetails('carnation')" class="w-full bg-pink-100 text-red-700 py-2 rounded-lg font-medium hover:bg-pink-200 transition duration-300 focus:outline-none focus:ring-2 focus:ring-red-500 focus:ring-opacity-50">
+                        Xem Chi Tiết
+                    </button>
+                    <div id="carnation-content" class="accordion-content mt-4 border-t pt-4 border-pink-500/30">
+                        <ul class="text-gray-700 space-y-2 list-disc pl-5">
+                            <li>**Ánh sáng:** Nắng đầy đủ (ít nhất 4-6 giờ/ngày).</li>
+                            <li>**Cắt tỉa:** Thường xuyên loại bỏ hoa héo để kéo dài thời gian nở hoa.</li>
+                            <li>**Thông gió:** Tránh môi trường quá ẩm, cần thông thoáng để tránh bệnh nấm.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 16: Mẫu Đơn -->
+                <div class="flower-card bg-orange-50 p-6 rounded-xl border border-orange-200" style="display: none;">
+                    <div class="text-4xl text-red-500 mb-4">👑</div>
+                    <h3 class="text-2xl font-semibold mb-3 text-orange-700">Chăm Sóc Mẫu Đơn</h3>
+                    <p class="text-gray-600 mb-4">Hoa Mẫu Đơn (Peony) cần mùa đông lạnh để phân hóa mầm hoa.</p>
+                    <button onclick="toggleDetails('peony')" class="w-full bg-orange-100 text-orange-700 py-2 rounded-lg font-medium hover:bg-orange-200 transition duration-300 focus:outline-none focus:ring-2 focus:ring-orange-500 focus:ring-opacity-50">
+                        Xem Chi Tiết
+                    </button>
+                    <div id="peony-content" class="accordion-content mt-4 border-t pt-4 border-orange-500/30">
+                        <ul class="text-gray-700 space-y-2 list-disc pl-5">
+                            <li>**Trồng:** Trồng củ/mắt mẫu đơn không quá sâu (chỉ 2-3 cm dưới mặt đất).</li>
+                            <li>**Ánh sáng:** Cần nắng đầy đủ (6+ giờ).</li>
+                            <li>**Hỗ trợ:** Cần cọc đỡ cho thân cây khi ra hoa lớn.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 17: Giấy -->
+                <div class="flower-card bg-purple-50 p-6 rounded-xl border border-purple-200" style="display: none;">
+                    <div class="text-4xl text-fuchsia-500 mb-4">🌺</div>
+                    <h3 class="text-2xl font-semibold mb-3 text-fuchsia-700">Chăm Sóc Hoa Giấy</h3>
+                    <p class="text-gray-600 mb-4">Hoa Giấy (Bougainvillea) cần sự "khắc khổ" để ra hoa rực rỡ.</p>
+                    <button onclick="toggleDetails('bougainvillea')" class="w-full bg-purple-100 text-fuchsia-700 py-2 rounded-lg font-medium hover:bg-purple-200 transition duration-300 focus:outline-none focus:ring-2 focus:ring-fuchsia-500 focus:ring-opacity-50">
+                        Xem Chi Tiết
+                    </button>
+                    <div id="bougainvillea-content" class="accordion-content mt-4 border-t pt-4 border-fuchsia-500/30">
+                        <ul class="text-gray-700 space-y-2 list-disc pl-5">
+                            <li>**Ánh sáng:** Bắt buộc phải có nắng trực tiếp, càng nhiều càng tốt.</li>
+                            <li>**Tưới nước:** Hãm nước trong 1-2 tuần (để đất khô hẳn) để kích thích cây ra hoa, sau đó mới tưới lại.</li>
+                            <li>**Cắt tỉa:** Cắt tỉa sau mỗi đợt hoa tàn.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 18: Anh Thảo -->
+                <div class="flower-card bg-lime-50 p-6 rounded-xl border border-lime-200" style="display: none;">
+                    <div class="text-4xl text-lime-600 mb-4">🌿</div>
+                    <h3 class="text-2xl font-semibold mb-3 text-lime-700">Chăm Sóc Anh Thảo</h3>
+                    <p class="text-gray-600 mb-4">Anh Thảo (Primrose) thích khí hậu mát mẻ và ánh sáng gián tiếp.</p>
+                    <button onclick="toggleDetails('primrose')" class="w-full bg-lime-100 text-lime-700 py-2 rounded-lg font-medium hover:bg-lime-200 transition duration-300 focus:outline-none focus:ring-2 focus:ring-lime-500 focus:ring-opacity-50">
+                        Xem Chi Tiết
+                    </button>
+                    <div id="primrose-content" class="accordion-content mt-4 border-t pt-4 border-lime-500/30">
+                        <ul class="text-gray-700 space-y-2 list-disc pl-5">
+                            <li>**Vị trí:** Đặt ở nơi có bóng râm nhẹ hoặc ánh sáng gián tiếp, tránh nắng gắt.</li>
+                            <li>**Tưới nước:** Giữ đất ẩm đều, nhưng tránh để úng rễ.</li>
+                            <li>**Nhiệt độ:** Nhiệt độ lý tưởng là mát mẻ (10-18°C).</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 19: Cát Tường -->
+                <div class="flower-card bg-indigo-50 p-6 rounded-xl border border-indigo-200" style="display: none;">
+                    <div class="text-4xl text-indigo-500 mb-4">💜</div>
+                    <h3 class="text-2xl font-semibold mb-3 text-indigo-700">Chăm Sóc Cát Tường</h3>
+                    <p class="text-gray-600 mb-4">Cát Tường (Lisianthus) là loài hoa mềm mại, thích ánh sáng mạnh.</p>
+                    <button onclick="toggleDetails('lisianthus')" class="w-full bg-indigo-100 text-indigo-700 py-2 rounded-lg font-medium hover:bg-indigo-200 transition duration-300 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-opacity-50">
+                        Xem Chi Tiết
+                    </button>
+                    <div id="lisianthus-content" class="accordion-content mt-4 border-t pt-4 border-indigo-500/30">
+                        <ul class="text-gray-700 space-y-2 list-disc pl-5">
+                            <li>**Ánh sáng:** Cần ánh sáng mạnh, nhưng tránh nắng gắt trực tiếp vào buổi trưa.</li>
+                            <li>**Đất:** Cần đất thoát nước tuyệt đối, dễ bị thối rễ nếu úng nước.</li>
+                            <li>**Hỗ trợ:** Cắm cọc đỡ kịp thời vì thân cây mỏng manh, dễ gãy.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 20: Dâm Bụt -->
+                <div class="flower-card bg-pink-100 p-6 rounded-xl border border-pink-300" style="display: none;">
+                    <div class="text-4xl text-red-600 mb-4">🔴</div>
+                    <h3 class="text-2xl font-semibold mb-3 text-red-700">Chăm Sóc Dâm Bụt (Bông Bụp)</h3>
+                    <p class="text-gray-600 mb-4">Dâm Bụt (Hibiscus) là loài cây nhiệt đới, cần nhiều nắng và nước.</p>
+                    <button onclick="toggleDetails('hibiscus')" class="w-full bg-pink-200 text-red-700 py-2 rounded-lg font-medium hover:bg-pink-300 transition duration-300 focus:outline-none focus:ring-2 focus:ring-red-500 focus:ring-opacity-50">
+                        Xem Chi Tiết
+                    </button>
+                    <div id="hibiscus-content" class="accordion-content mt-4 border-t pt-4 border-red-500/30">
+                        <ul class="text-gray-700 space-y-2 list-disc pl-5">
+                            <li>**Ánh sáng:** Nắng trực tiếp, tối thiểu 6 giờ/ngày.</li>
+                            <li>**Tưới nước:** Tưới hàng ngày, đặc biệt vào mùa hè, giữ cho đất luôn ẩm.</li>
+                            <li>**Cắt tỉa:** Cắt tỉa cành để cây ra nhiều chồi mới và hoa.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 21: Đỗ Quyên -->
+                <div class="flower-card bg-fuchsia-50 p-6 rounded-xl border border-fuchsia-200" style="display: none;">
+                    <div class="text-4xl text-fuchsia-500 mb-4">🏵️</div>
+                    <h3 class="text-2xl font-semibold mb-3 text-fuchsia-700">Chăm Sóc Đỗ Quyên</h3>
+                    <p class="text-gray-600 mb-4">Đỗ Quyên (Azalea) là loài hoa ưa bóng râm và đất chua.</p>
+                    <button onclick="toggleDetails('azalea')" class="w-full bg-fuchsia-100 text-fuchsia-700 py-2 rounded-lg font-medium hover:bg-fuchsia-200 transition duration-300 focus:outline-none focus:ring-2 focus:ring-fuchsia-500 focus:ring-opacity-50">
+                        Xem Chi Tiết
+                    </button>
+                    <div id="azalea-content" class="accordion-content mt-4 border-t pt-4 border-fuchsia-500/30">
+                        <ul class="text-gray-700 space-y-2 list-disc pl-5">
+                            <li>**Đất:** Cần đất có tính axit (chua), sử dụng rêu than bùn hoặc vỏ cây thông.</li>
+                            <li>**Vị trí:** Trồng dưới bóng râm của cây lớn hoặc nơi có nắng sáng gián tiếp.</li>
+                            <li>**Tưới nước:** Tưới bằng nước mưa hoặc nước đã khử clo/canxi để duy trì độ pH thấp.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 22: Hồng Môn -->
+                <div class="flower-card bg-red-50 p-6 rounded-xl border border-red-200" style="display: none;">
+                    <div class="text-4xl text-red-500 mb-4">❤️</div>
+                    <h3 class="text-2xl font-semibold mb-3 text-red-700">Chăm Sóc Hồng Môn</h3>
+                    <p class="text-gray-600 mb-4">Hồng Môn (Anthurium) là cây nội thất, ưa ẩm và ánh sáng nhẹ.</p>
+                    <button onclick="toggleDetails('anthurium')" class="w-full bg-red-100 text-red-700 py-2 rounded-lg font-medium hover:bg-red-200 transition duration-300 focus:outline-none focus:ring-2 focus:ring-red-500 focus:ring-opacity-50">
+                        Xem Chi Tiết
+                    </button>
+                    <div id="anthurium-content" class="accordion-content mt-4 border-t pt-4 border-red-500/30">
+                        <ul class="text-gray-700 space-y-2 list-disc pl-5">
+                            <li>**Vị trí:** Nơi có ánh sáng gián tiếp mạnh, tránh ánh nắng trực tiếp làm cháy lá.</li>
+                            <li>**Độ ẩm:** Phun sương cho lá thường xuyên để tăng độ ẩm xung quanh cây.</li>
+                            <li>**Tưới nước:** Để đất khô một chút giữa các lần tưới.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 23: Oải Hương -->
+                <div class="flower-card bg-purple-100 p-6 rounded-xl border border-purple-300" style="display: none;">
+                    <div class="text-4xl text-purple-700 mb-4">💜</div>
+                    <h3 class="text-2xl font-semibold mb-3 text-purple-800">Chăm Sóc Oải Hương</h3>
+                    <p class="text-gray-600 mb-4">Oải Hương (Lavender) là loài cây chịu hạn, thích đất nghèo dinh dưỡng.</p>
+                    <button onclick="toggleDetails('lavender')" class="w-full bg-purple-200 text-purple-700 py-2 rounded-lg font-medium hover:bg-purple-300 transition duration-300 focus:outline-none focus:ring-2 focus:ring-purple-500 focus:ring-opacity-50">
+                        Xem Chi Tiết
+                    </button>
+                    <div id="lavender-content" class="accordion-content mt-4 border-t pt-4 border-purple-500/30">
+                        <ul class="text-gray-700 space-y-2 list-disc pl-5">
+                            <li>**Ánh sáng:** Bắt buộc nắng trực tiếp đầy đủ (6-8 giờ/ngày).</li>
+                            <li>**Đất:** Ưu tiên đất cát, đá dăm, thoát nước cực nhanh.</li>
+                            <li>**Tưới nước:** Tưới rất ít, chỉ khi đất hoàn toàn khô, vì Oải Hương dễ bị thối rễ.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 24: Trạng Nguyên -->
+                <div class="flower-card bg-red-100 p-6 rounded-xl border border-red-300" style="display: none;">
+                    <div class="text-4xl text-red-700 mb-4">🌟</div>
+                    <h3 class="text-2xl font-semibold mb-3 text-red-800">Chăm Sóc Trạng Nguyên</h3>
+                    <p class="text-gray-600 mb-4">Hoa Trạng Nguyên (Poinsettia) cần bóng tối để đổi màu lá (bracts).</p>
+                    <button onclick="toggleDetails('poinsettia')" class="w-full bg-red-200 text-red-700 py-2 rounded-lg font-medium hover:bg-red-300 transition duration-300 focus:outline-none focus:ring-2 focus:ring-red-500 focus:ring-opacity-50">
+                        Xem Chi Tiết
+                    </button>
+                    <div id="poinsettia-content" class="accordion-content mt-4 border-t pt-4 border-red-500/30">
+                        <ul class="text-gray-700 space-y-2 list-disc pl-5">
+                            <li>**Kích màu:** Để cây trong bóng tối hoàn toàn (14 giờ liên tục) mỗi đêm trong khoảng 8 tuần vào mùa thu.</li>
+                            <li>**Tưới nước:** Tưới khi đất mặt khô, tránh để cây bị khô héo hoặc úng.</li>
+                            <li>**Vị trí:** Tránh gió lùa và nhiệt độ thay đổi đột ngột.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- --- THẺ HOA MỚI (BỊ ẨN THEO YÊU CẦU) --- -->
+
+                <!-- Card 25: Đồng Tiền -->
+                <div class="flower-card bg-yellow-50 p-6 rounded-xl border border-yellow-300" style="display: none;">
+                    <div class="text-4xl text-red-500 mb-4">💮</div>
+                    <h3 class="text-2xl font-semibold mb-3 text-orange-700">Chăm Sóc Hoa Đồng Tiền</h3>
+                    <p class="text-gray-600 mb-4">Đồng Tiền (Gerbera Daisy) thích nắng sáng, cần đất thoát nước tốt.</p>
+                    <button onclick="toggleDetails('gerbera')" class="w-full bg-yellow-200 text-orange-700 py-2 rounded-lg font-medium hover:bg-yellow-300 transition duration-300 focus:outline-none focus:ring-2 focus:ring-orange-500 focus:ring-opacity-50">
+                        Xem Chi Tiết
+                    </button>
+                    <div id="gerbera-content" class="accordion-content mt-4 border-t pt-4 border-orange-500/30">
+                        <ul class="text-gray-700 space-y-2 list-disc pl-5">
+                            <li>**Ánh sáng:** Nắng đầy đủ vào buổi sáng, tránh nắng gắt buổi trưa.</li>
+                            <li>**Đất:** Rất dễ thối rễ, cần giá thể xốp, thoát nước cực nhanh.</li>
+                            <li>**Tưới nước:** Tưới trực tiếp vào gốc, tránh làm ướt lá và cuống hoa.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 26: Súng -->
+                <div class="flower-card bg-blue-50 p-6 rounded-xl border border-blue-300" style="display: none;">
+                    <div class="text-4xl text-blue-500 mb-4">🏞️</div>
+                    <h3 class="text-2xl font-semibold mb-3 text-blue-700">Chăm Sóc Hoa Súng</h3>
+                    <p class="text-gray-600 mb-4">Hoa Súng (Water Lily) là loài hoa thủy sinh, cần môi trường nước tĩnh.</p>
+                    <button onclick="toggleDetails('waterlily')" class="w-full bg-blue-100 text-blue-700 py-2 rounded-lg font-medium hover:bg-blue-200 transition duration-300 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-opacity-50">
+                        Xem Chi Tiết
+                    </button>
+                    <div id="waterlily-content" class="accordion-content mt-4 border-t pt-4 border-blue-500/30">
+                        <ul class="text-gray-700 space-y-2 list-disc pl-5">
+                            <li>**Ánh sáng:** Cần nắng trực tiếp tối thiểu 6 giờ/ngày.</li>
+                            <li>**Trồng:** Trồng củ trong bùn hoặc đất sét nặng rồi đặt chậu xuống đáy ao/bể.</li>
+                            <li>**Dinh dưỡng:** Bón phân chậm tan dạng viên nén cho cây thủy sinh, đặt sâu dưới bùn.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 27: Anh Đào -->
+                <div class="flower-card bg-pink-100 p-6 rounded-xl border border-pink-300" style="display: none;">
+                    <div class="text-4xl text-pink-500 mb-4">🌸</div>
+                    <h3 class="text-2xl font-semibold mb-3 text-pink-700">Chăm Sóc Hoa Anh Đào</h3>
+                    <p class="text-gray-600 mb-4">Anh Đào (Cherry Blossom) cần chu kỳ lạnh sâu để ra hoa đồng loạt.</p>
+                    <button onclick="toggleDetails('cherryblossom')" class="w-full bg-pink-200 text-pink-700 py-2 rounded-lg font-medium hover:bg-pink-300 transition duration-300 focus:outline-none focus:ring-2 focus:ring-pink-500 focus:ring-opacity-50">
+                        Xem Chi Tiết
+                    </button>
+                    <div id="cherryblossom-content" class="accordion-content mt-4 border-t pt-4 border-pink-500/30">
+                        <ul class="text-gray-700 space-y-2 list-disc pl-5">
+                            <li>**Nhiệt độ:** Cần thời gian ngủ đông với nhiệt độ thấp (dưới 7°C) trong vài tuần.</li>
+                            <li>**Đất:** Ưu tiên đất tơi xốp, giàu mùn và thoát nước tốt, hơi axit.</li>
+                            <li>**Cắt tỉa:** Cắt tỉa sau khi hoa tàn để tạo dáng và loại bỏ cành khô.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 28: Bách Hợp -->
+                <div class="flower-card bg-gray-50 p-6 rounded-xl border border-gray-300" style="display: none;">
+                    <div class="text-4xl text-gray-700 mb-4">⚪</div>
+                    <h3 class="text-2xl font-semibold mb-3 text-gray-800">Chăm Sóc Hoa Bách Hợp</h3>
+                    <p class="text-gray-600 mb-4">Bách Hợp (Lily - Calla/Trumpet) thích hợp trồng nơi thoáng mát, ánh sáng tán xạ.</p>
+                    <button onclick="toggleDetails('calla')" class="w-full bg-gray-100 text-gray-700 py-2 rounded-lg font-medium hover:bg-gray-200 transition duration-300 focus:outline-none focus:ring-2 focus:ring-gray-500 focus:ring-opacity-50">
+                        Xem Chi Tiết
+                    </button>
+                    <div id="calla-content" class="accordion-content mt-4 border-t pt-4 border-gray-500/30">
+                        <ul class="text-gray-700 space-y-2 list-disc pl-5">
+                            <li>**Ánh sáng:** Ánh sáng gián tiếp hoặc bán râm.</li>
+                            <li>**Đất:** Đất trồng cần tơi xốp, giữ ẩm tốt nhưng không được úng.</li>
+                            <li>**Tưới nước:** Giữ ẩm đều đặn, đặc biệt là trong giai đoạn ra hoa.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 29: Dã Quỳ -->
+                <div class="flower-card bg-amber-50 p-6 rounded-xl border border-amber-300" style="display: none;">
+                    <div class="text-4xl text-yellow-600 mb-4">💛</div>
+                    <h3 class="text-2xl font-semibold mb-3 text-amber-700">Chăm Sóc Hoa Dã Quỳ</h3>
+                    <p class="text-gray-600 mb-4">Dã Quỳ (Wild Sunflower) là loài hoa hoang dã, dễ trồng, ưa nắng. </p>
+                    <button onclick="toggleDetails('wildsunflower')" class="w-full bg-amber-100 text-amber-700 py-2 rounded-lg font-medium hover:bg-amber-200 transition duration-300 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:ring-opacity-50">
+                        Xem Chi Tiết
+                    </button>
+                    <div id="wildsunflower-content" class="accordion-content mt-4 border-t pt-4 border-amber-500/30">
+                        <ul class="text-gray-700 space-y-2 list-disc pl-5">
+                            <li>**Ánh sáng:** Cần nắng trực tiếp hoàn toàn để nở hoa rực rỡ.</li>
+                            <li>**Đất:** Có thể phát triển trên đất nghèo dinh dưỡng, nhưng cần thoát nước tốt.</li>
+                            <li>**Cắt tỉa:** Cắt tỉa sau khi cây tàn để kiểm soát chiều cao và tạo hình.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 30: Dạ Yến Thảo -->
+                <div class="flower-card bg-purple-50 p-6 rounded-xl border border-purple-300" style="display: none;">
+                    <div class="text-4xl text-purple-600 mb-4">💜</div>
+                    <h3 class="text-2xl font-semibold mb-3 text-purple-700">Chăm Sóc Dạ Yến Thảo</h3>
+                    <p class="text-gray-600 mb-4">Dạ Yến Thảo (Petunia) là hoa treo phổ biến, cần nắng và thoát nước nhanh.</p>
+                    <button onclick="toggleDetails('petunia')" class="w-full bg-purple-100 text-purple-700 py-2 rounded-lg font-medium hover:bg-purple-200 transition duration-300 focus:outline-none focus:ring-2 focus:ring-purple-500 focus:ring-opacity-50">
+                        Xem Chi Tiết
+                    </button>
+                    <div id="petunia-content" class="accordion-content mt-4 border-t pt-4 border-purple-500/30">
+                        <ul class="text-gray-700 space-y-2 list-disc pl-5">
+                            <li>**Ánh sáng:** Nắng đầy đủ (ít nhất 6 giờ) để ra hoa liên tục.</li>
+                            <li>**Tưới nước:** Tưới khi đất hơi khô, tránh tưới vào hoa và lá để ngăn nấm mốc.</li>
+                            <li>**Dinh dưỡng:** Bón phân lỏng giàu Lân (P) hàng tuần.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 31: Diên Vỹ -->
+                <div class="flower-card bg-indigo-50 p-6 rounded-xl border border-indigo-300" style="display: none;">
+                    <div class="text-4xl text-blue-600 mb-4">💙</div>
+                    <h3 class="text-2xl font-semibold mb-3 text-indigo-700">Chăm Sóc Hoa Diên Vỹ</h3>
+                    <p class="text-gray-600 mb-4">Diên Vỹ (Iris) nổi bật với hình dáng độc đáo, cần đất tơi xốp, nhiều nắng.</p>
+                    <button onclick="toggleDetails('iris')" class="w-full bg-indigo-100 text-indigo-700 py-2 rounded-lg font-medium hover:bg-indigo-200 transition duration-300 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-opacity-50">
+                        Xem Chi Tiết
+                    </button>
+                    <div id="iris-content" class="accordion-content mt-4 border-t pt-4 border-indigo-500/30">
+                        <ul class="text-gray-700 space-y-2 list-disc pl-5">
+                            <li>**Trồng:** Trồng thân rễ (rhizome) gần bề mặt đất để hấp thụ ánh nắng.</li>
+                            <li>**Ánh sáng:** Nắng đầy đủ (6-8 giờ/ngày) là tốt nhất.</li>
+                            <li>**Tưới nước:** Tưới vừa phải, đặc biệt trong mùa khô.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 32: Hải Đường -->
+                <div class="flower-card bg-red-50 p-6 rounded-xl border border-red-300" style="display: none;">
+                    <div class="text-4xl text-pink-600 mb-4">🌷</div>
+                    <h3 class="text-2xl font-semibold mb-3 text-red-700">Chăm Sóc Hải Đường</h3>
+                    <p class="text-gray-600 mb-4">Hải Đường (Camellia) là cây thân gỗ, ưa mát và đất có tính axit.</p>
+                    <button onclick="toggleDetails('camellia')" class="w-full bg-red-100 text-red-700 py-2 rounded-lg font-medium hover:bg-red-200 transition duration-300 focus:outline-none focus:ring-2 focus:ring-red-500 focus:ring-opacity-50">
+                        Xem Chi Tiết
+                    </button>
+                    <div id="camellia-content" class="accordion-content mt-4 border-t pt-4 border-red-500/30">
+                        <ul class="text-gray-700 space-y-2 list-disc pl-5">
+                            <li>**Vị trí:** Bóng râm nhẹ, tránh nắng trực tiếp vào buổi chiều.</li>
+                            <li>**Đất:** Cần đất chua, giàu mùn và thoát nước tốt (pH 5.5 - 6.5).</li>
+                            <li>**Tưới nước:** Giữ đất ẩm đều, không để đất bị khô cứng.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 33: Hương Thảo -->
+                <div class="flower-card bg-green-50 p-6 rounded-xl border border-green-300" style="display: none;">
+                    <div class="text-4xl text-green-700 mb-4">🍃</div>
+                    <h3 class="text-2xl font-semibold mb-3 text-green-800">Chăm Sóc Hương Thảo</h3>
+                    <p class="text-gray-600 mb-4">Hương Thảo (Rosemary) là cây gia vị, ưa nắng và chịu hạn tốt.</p>
+                    <button onclick="toggleDetails('rosemary')" class="w-full bg-green-100 text-green-700 py-2 rounded-lg font-medium hover:bg-green-200 transition duration-300 focus:outline-none focus:ring-2 focus:ring-green-500 focus:ring-opacity-50">
+                        Xem Chi Tiết
+                    </button>
+                    <div id="rosemary-content" class="accordion-content mt-4 border-t pt-4 border-green-500/30">
+                        <ul class="text-gray-700 space-y-2 list-disc pl-5">
+                            <li>**Ánh sáng:** Cần nắng trực tiếp tối thiểu 6 giờ/ngày.</li>
+                            <li>**Tưới nước:** Để đất khô hẳn giữa các lần tưới; tránh tưới quá nhiều gây thối rễ.</li>
+                            <li>**Thông gió:** Đảm bảo cây có không khí lưu thông tốt.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 34: Kim Ngân -->
+                <div class="flower-card bg-yellow-50 p-6 rounded-xl border border-yellow-300" style="display: none;">
+                    <div class="text-4xl text-amber-600 mb-4">🌼</div>
+                    <h3 class="text-2xl font-semibold mb-3 text-amber-700">Chăm Sóc Kim Ngân</h3>
+                    <p class="text-gray-600 mb-4">Kim Ngân (Honeysuckle) là cây leo, có mùi thơm, cần giàn leo vững chắc.</p>
+                    <button onclick="toggleDetails('honeysuckle')" class="w-full bg-yellow-100 text-amber-700 py-2 rounded-lg font-medium hover:bg-yellow-200 transition duration-300 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:ring-opacity-50">
+                        Xem Chi Tiết
+                    </button>
+                    <div id="honeysuckle-content" class="accordion-content mt-4 border-t pt-4 border-amber-500/30">
+                        <ul class="text-gray-700 space-y-2 list-disc pl-5">
+                            <li>**Ánh sáng:** Ưa nắng đầy đủ hoặc bán râm.</li>
+                            <li>**Hỗ trợ:** Cần giàn hoặc hàng rào để cây leo bám.</li>
+                            <li>**Cắt tỉa:** Cắt tỉa sau khi ra hoa để kiểm soát sự phát triển.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 35: Lài (Nhài) -->
+                <div class="flower-card bg-white p-6 rounded-xl border border-gray-300" style="display: none;">
+                    <div class="text-4xl text-gray-700 mb-4">⚪</div>
+                    <h3 class="text-2xl font-semibold mb-3 text-gray-800">Chăm Sóc Hoa Lài (Nhài)</h3>
+                    <p class="text-gray-600 mb-4">Hoa Lài (Jasmine) có mùi thơm nồng, thích khí hậu ấm áp.</p>
+                    <button onclick="toggleDetails('jasmine')" class="w-full bg-gray-100 text-gray-700 py-2 rounded-lg font-medium hover:bg-gray-200 transition duration-300 focus:outline-none focus:ring-2 focus:ring-gray-500 focus:ring-opacity-50">
+                        Xem Chi Tiết
+                    </button>
+                    <div id="jasmine-content" class="accordion-content mt-4 border-t pt-4 border-gray-500/30">
+                        <ul class="text-gray-700 space-y-2 list-disc pl-5">
+                            <li>**Ánh sáng:** Cần nắng đầy đủ (4-6 giờ/ngày).</li>
+                            <li>**Tưới nước:** Giữ đất ẩm đều, không để đất quá khô.</li>
+                            <li>**Cắt tỉa:** Cắt tỉa thường xuyên để kích thích ra chồi và hoa mới.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 36: Mào Gà -->
+                <div class="flower-card bg-orange-50 p-6 rounded-xl border border-orange-300" style="display: none;">
+                    <div class="text-4xl text-red-700 mb-4">🐔</div>
+                    <h3 class="text-2xl font-semibold mb-3 text-orange-700">Chăm Sóc Hoa Mào Gà</h3>
+                    <p class="text-gray-600 mb-4">Mào Gà (Celosia) có hình dáng độc đáo, chịu nóng và nắng tốt.</p>
+                    <button onclick="toggleDetails('celosia')" class="w-full bg-orange-100 text-orange-700 py-2 rounded-lg font-medium hover:bg-orange-200 transition duration-300 focus:outline-none focus:ring-2 focus:ring-orange-500 focus:ring-opacity-50">
+                        Xem Chi Tiết
+                    </button>
+                    <div id="celosia-content" class="accordion-content mt-4 border-t pt-4 border-orange-500/30">
+                        <ul class="text-gray-700 space-y-2 list-disc pl-5">
+                            <li>**Ánh sáng:** Nắng trực tiếp hoàn toàn để hoa có màu sắc rực rỡ.</li>
+                            <li>**Tưới nước:** Tưới vừa đủ, tránh úng nước.</li>
+                            <li>**Dinh dưỡng:** Bón phân cân đối để hỗ trợ sự phát triển của hoa.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 37: Ngọc Lan -->
+                <div class="flower-card bg-white p-6 rounded-xl border border-gray-300" style="display: none;">
+                    <div class="text-4xl text-yellow-600 mb-4">🤍</div>
+                    <h3 class="text-2xl font-semibold mb-3 text-gray-800">Chăm Sóc Hoa Ngọc Lan</h3>
+                    <p class="text-gray-600 mb-4">Ngọc Lan (Magnolia) là cây thân gỗ, ưa nắng và đất ẩm.</p>
+                    <button onclick="toggleDetails('magnolia')" class="w-full bg-gray-100 text-gray-700 py-2 rounded-lg font-medium hover:bg-gray-200 transition duration-300 focus:outline-none focus:ring-2 focus:ring-gray-500 focus:ring-opacity-50">
+                        Xem Chi Tiết
+                    </button>
+                    <div id="magnolia-content" class="accordion-content mt-4 border-t pt-4 border-gray-500/30">
+                        <ul class="text-gray-700 space-y-2 list-disc pl-5">
+                            <li>**Ánh sáng:** Nắng đầy đủ hoặc bán râm.</li>
+                            <li>**Đất:** Đất giàu hữu cơ, hơi axit và giữ ẩm tốt.</li>
+                            <li>**Tưới nước:** Tưới thường xuyên, đặc biệt là khi cây còn non.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 38: Phượng (Hoa học trò) -->
+                <div class="flower-card bg-red-100 p-6 rounded-xl border border-red-300" style="display: none;">
+                    <div class="text-4xl text-red-700 mb-4">🔥</div>
+                    <h3 class="text-2xl font-semibold mb-3 text-red-800">Chăm Sóc Hoa Phượng</h3>
+                    <p class="text-gray-600 mb-4">Phượng (Flamboyant) là cây bóng mát, chịu hạn và cần ít chăm sóc.</p>
+                    <button onclick="toggleDetails('flamboyant')" class="w-full bg-red-200 text-red-700 py-2 rounded-lg font-medium hover:bg-red-300 transition duration-300 focus:outline-none focus:ring-2 focus:ring-red-500 focus:ring-opacity-50">
+                        Xem Chi Tiết
+                    </button>
+                    <div id="flamboyant-content" class="accordion-content mt-4 border-t pt-4 border-red-500/30">
+                        <ul class="text-gray-700 space-y-2 list-disc pl-5">
+                            <li>**Ánh sáng:** Nắng trực tiếp hoàn toàn.</li>
+                            <li>**Tưới nước:** Cây trưởng thành chịu hạn tốt, chỉ cần tưới khi còn non.</li>
+                            <li>**Đất:** Thích nghi với nhiều loại đất, miễn là thoát nước tốt.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 39: Sữa -->
+                <div class="flower-card bg-green-50 p-6 rounded-xl border border-green-300" style="display: none;">
+                    <div class="text-4xl text-green-700 mb-4">🌳</div>
+                    <h3 class="text-2xl font-semibold mb-3 text-green-800">Chăm Sóc Cây Sữa</h3>
+                    <p class="text-gray-600 mb-4">Cây Sữa (Alstonia) là cây thân gỗ lớn, có mùi thơm đặc trưng vào đêm.</p>
+                    <button onclick="toggleDetails('alstonia')" class="w-full bg-green-100 text-green-700 py-2 rounded-lg font-medium hover:bg-green-200 transition duration-300 focus:outline-none focus:ring-2 focus:ring-green-500 focus:ring-opacity-50">
+                        Xem Chi Tiết
+                    </button>
+                    <div id="alstonia-content" class="accordion-content mt-4 border-t pt-4 border-green-500/30">
+                        <ul class="text-gray-700 space-y-2 list-disc pl-5">
+                            <li>**Ánh sáng:** Nắng đầy đủ, thích nghi tốt với môi trường đô thị.</li>
+                            <li>**Tưới nước:** Tưới đẫm khi còn non, cây trưởng thành chịu hạn tốt.</li>
+                            <li>**Cắt tỉa:** Hạn chế cắt tỉa quá mạnh để tránh làm hỏng cấu trúc cây.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 40: Thạch Thảo -->
+                <div class="flower-card bg-purple-50 p-6 rounded-xl border border-purple-300" style="display: none;">
+                    <div class="text-4xl text-purple-600 mb-4">💜</div>
+                    <h3 class="text-2xl font-semibold mb-3 text-purple-700">Chăm Sóc Hoa Thạch Thảo</h3>
+                    <p class="text-gray-600 mb-4">Thạch Thảo (Aster) là loài hoa nhỏ, thích khí hậu mát mẻ và nắng.</p>
+                    <button onclick="toggleDetails('aster')" class="w-full bg-purple-100 text-purple-700 py-2 rounded-lg font-medium hover:bg-purple-200 transition duration-300 focus:outline-none focus:ring-2 focus:ring-purple-500 focus:ring-opacity-50">
+                        Xem Chi Tiết
+                    </button>
+                    <div id="aster-content" class="accordion-content mt-4 border-t pt-4 border-purple-500/30">
+                        <ul class="text-gray-700 space-y-2 list-disc pl-5">
+                            <li>**Ánh sáng:** Nắng đầy đủ là tốt nhất.</li>
+                            <li>**Tưới nước:** Tưới nước đều đặn để giữ đất ẩm, đặc biệt trong thời kỳ ra hoa.</li>
+                            <li>**Cắt tỉa:** Loại bỏ hoa tàn để khuyến khích cây ra hoa đợt tiếp theo.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 41: Thược Dược -->
+                <div class="flower-card bg-pink-50 p-6 rounded-xl border border-pink-300" style="display: none;">
+                    <div class="text-4xl text-pink-600 mb-4">🌺</div>
+                    <h3 class="text-2xl font-semibold mb-3 text-pink-700">Chăm Sóc Hoa Thược Dược</h3>
+                    <p class="text-gray-600 mb-4">Thược Dược (Dahlia) nở hoa lớn, cần đất giàu dinh dưỡng và nắng.</p>
+                    <button onclick="toggleDetails('dahlia')" class="w-full bg-pink-100 text-pink-700 py-2 rounded-lg font-medium hover:bg-pink-200 transition duration-300 focus:outline-none focus:ring-2 focus:ring-pink-500 focus:ring-opacity-50">
+                        Xem Chi Tiết
+                    </button>
+                    <div id="dahlia-content" class="accordion-content mt-4 border-t pt-4 border-pink-500/30">
+                        <ul class="text-gray-700 space-y-2 list-disc pl-5">
+                            <li>**Trồng củ:** Trồng củ sau khi hết sương giá, cần cắm cọc đỡ ngay từ đầu.</li>
+                            <li>**Ánh sáng:** Nắng đầy đủ (ít nhất 6 giờ).</li>
+                            <li>**Tưới nước:** Tưới đẫm và sâu khi cây bắt đầu phát triển mạnh.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 42: Thủy Tiên -->
+                <div class="flower-card bg-yellow-50 p-6 rounded-xl border border-yellow-300" style="display: none;">
+                    <div class="text-4xl text-yellow-600 mb-4">🌼</div>
+                    <h3 class="text-2xl font-semibold mb-3 text-yellow-700">Chăm Sóc Hoa Thủy Tiên</h3>
+                    <p class="text-gray-600 mb-4">Thủy Tiên (Narcissus) là hoa củ, thường được trồng trong nước vào dịp Tết.</p>
+                    <button onclick="toggleDetails('narcissus')" class="w-full bg-yellow-100 text-yellow-700 py-2 rounded-lg font-medium hover:bg-yellow-200 transition duration-300 focus:outline-none focus:ring-2 focus:ring-yellow-500 focus:ring-opacity-50">
+                        Xem Chi Tiết
+                    </button>
+                    <div id="narcissus-content" class="accordion-content mt-4 border-t pt-4 border-yellow-500/30">
+                        <ul class="text-gray-700 space-y-2 list-disc pl-5">
+                            <li>**Trồng nước:** Gọt củ sạch sẽ, đặt củ trong bát nước sao cho rễ ngập nước và mầm hướng lên.</li>
+                            <li>**Ánh sáng:** Nơi mát mẻ, có ánh sáng gián tiếp.</li>
+                            <li>**Kiểm soát:** Điều chỉnh nhiệt độ và ánh sáng để hoa nở đúng dịp Tết.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 43: Tử Đằng -->
+                <div class="flower-card bg-purple-100 p-6 rounded-xl border border-purple-300" style="display: none;">
+                    <div class="text-4xl text-purple-700 mb-4">🍇</div>
+                    <h3 class="text-2xl font-semibold mb-3 text-purple-800">Chăm Sóc Hoa Tử Đằng</h3>
+                    <p class="text-gray-600 mb-4">Tử Đằng (Wisteria) là cây dây leo lớn, cần giàn đỡ cực kỳ chắc chắn.</p>
+                    <button onclick="toggleDetails('wisteria')" class="w-full bg-purple-200 text-purple-700 py-2 rounded-lg font-medium hover:bg-purple-300 transition duration-300 focus:outline-none focus:ring-2 focus:ring-purple-500 focus:ring-opacity-50">
+                        Xem Chi Tiết
+                    </button>
+                    <div id="wisteria-content" class="accordion-content mt-4 border-t pt-4 border-purple-500/30">
+                        <ul class="text-gray-700 space-y-2 list-disc pl-5">
+                            <li>**Ánh sáng:** Cần nắng đầy đủ để kích thích ra hoa.</li>
+                            <li>**Cắt tỉa:** Cắt tỉa mạnh vào mùa đông và cắt ngắn chồi mới vào mùa hè để khuyến khích ra hoa.</li>
+                            <li>**Hỗ trợ:** Cây phát triển rất mạnh, phải có giàn thép hoặc gỗ cứng.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 44: Xương Rồng Bát Tiên -->
+                <div class="flower-card bg-green-50 p-6 rounded-xl border border-green-300" style="display: none;">
+                    <div class="text-4xl text-red-600 mb-4">🌵</div>
+                    <h3 class="text-2xl font-semibold mb-3 text-green-700">Chăm Sóc Xương Rồng Bát Tiên</h3>
+                    <p class="text-gray-600 mb-4">Xương Rồng Bát Tiên (Crown of Thorns) là cây mọng nước, chịu khô hạn.</p>
+                    <button onclick="toggleDetails('crownofthorns')" class="w-full bg-green-100 text-green-700 py-2 rounded-lg font-medium hover:bg-green-200 transition duration-300 focus:outline-none focus:ring-2 focus:ring-green-500 focus:ring-opacity-50">
+                        Xem Chi Tiết
+                    </button>
+                    <div id="crownofthorns-content" class="accordion-content mt-4 border-t pt-4 border-green-500/30">
+                        <ul class="text-gray-700 space-y-2 list-disc pl-5">
+                            <li>**Ánh sáng:** Nắng trực tiếp hoặc ánh sáng mạnh.</li>
+                            <li>**Tưới nước:** Tưới ít, để đất khô hoàn toàn giữa các lần tưới.</li>
+                            <li>**Đất:** Cần đất có nhiều cát hoặc sỏi để đảm bảo thoát nước tối đa.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 45: Bông Ổi (Trâm ổi) -->
+                <div class="flower-card bg-orange-50 p-6 rounded-xl border border-orange-300" style="display: none;">
+                    <div class="text-4xl text-orange-500 mb-4">🌈</div>
+                    <h3 class="text-2xl font-semibold mb-3 text-orange-700">Chăm Sóc Bông Ổi (Trâm ổi)</h3>
+                    <p class="text-gray-600 mb-4">Bông Ổi (Lantana) đổi màu, chịu hạn, ra hoa liên tục trong điều kiện nắng gắt.</p>
+                    <button onclick="toggleDetails('lantana')" class="w-full bg-orange-100 text-orange-700 py-2 rounded-lg font-medium hover:bg-orange-200 transition duration-300 focus:outline-none focus:ring-2 focus:ring-orange-500 focus:ring-opacity-50">
+                        Xem Chi Tiết
+                    </button>
+                    <div id="lantana-content" class="accordion-content mt-4 border-t pt-4 border-orange-500/30">
+                        <ul class="text-gray-700 space-y-2 list-disc pl-5">
+                            <li>**Ánh sáng:** Nắng trực tiếp hoàn toàn để hoa ra rộ và đổi màu đẹp.</li>
+                            <li>**Tưới nước:** Chịu hạn tốt, tưới khi đất khô.</li>
+                            <li>**Cắt tỉa:** Cắt tỉa thường xuyên để giữ dáng và loại bỏ hạt.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 46: Ti Gôn -->
+                <div class="flower-card bg-pink-50 p-6 rounded-xl border border-pink-300" style="display: none;">
+                    <div class="text-4xl text-pink-600 mb-4">💗</div>
+                    <h3 class="text-2xl font-semibold mb-3 text-pink-700">Chăm Sóc Hoa Ti Gôn</h3>
+                    <p class="text-gray-600 mb-4">Ti Gôn (Coral Vine) là cây leo, dễ trồng, hoa hình tim đáng yêu.</p>
+                    <button onclick="toggleDetails('coralvine')" class="w-full bg-pink-100 text-pink-700 py-2 rounded-lg font-medium hover:bg-pink-200 transition duration-300 focus:outline-none focus:ring-2 focus:ring-pink-500 focus:ring-opacity-50">
+                        Xem Chi Tiết
+                    </button>
+                    <div id="coralvine-content" class="accordion-content mt-4 border-t pt-4 border-pink-500/30">
+                        <ul class="text-gray-700 space-y-2 list-disc pl-5">
+                            <li>**Ánh sáng:** Nắng đầy đủ (6+ giờ) là tốt nhất cho sự ra hoa.</li>
+                            <li>**Đất:** Không kén đất, miễn là thoát nước tốt.</li>
+                            <li>**Hỗ trợ:** Cần giàn hoặc hàng rào vì cây leo nhanh và mạnh.</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Phần Công Cụ Hữu Ích -->
+        <section class="bg-emerald-50 p-8 rounded-2xl border-2 border-emerald-200" id="tools">
+            <h2 class="text-3xl font-bold mb-6 text-emerald-700 text-center">Các Công Cụ và Kỹ Thuật Quan Trọng</h2>
+            <div class="grid md:grid-cols-2 gap-6">
+                <!-- Công cụ 1: Cắt tỉa -->
+                <div class="p-5 bg-white rounded-xl shadow-md flex items-start space-x-4">
+                    <div class="text-3xl text-red-500 flex-shrink-0">✂️</div>
+                    <div>
+                        <h4 class="font-semibold text-xl text-gray-800">Kỹ Thuật Cắt Tỉa</h4>
+                        <p class="text-gray-600 text-sm mt-1">Loại bỏ lá vàng úa và cành khô để tập trung năng lượng cho chồi mới và giúp cây thông thoáng, tránh sâu bệnh.</p>
+                    </div>
+                </div>
+                <!-- Công cụ 2: Phòng ngừa sâu bệnh -->
+                <div class="p-5 bg-white rounded-xl shadow-md flex items-start space-x-4">
+                    <div class="text-3xl text-amber-500 flex-shrink-0">🐞</div>
+                    <div>
+                        <h4 class="font-semibold text-xl text-gray-800">Phòng Ngừa Sâu Bệnh</h4>
+                        <p class="text-gray-600 text-sm mt-1">Kiểm tra cây thường xuyên. Sử dụng dung dịch xà phòng loãng hoặc thuốc trừ sâu sinh học khi phát hiện sâu bọ.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white mt-12 p-6 text-center">
+        <p class="text-sm">&copy; 2025 chăm sóc hoa. Tất cả bí quyết được sưu tầm và tổng hợp.</p>
+        <li> gồm các thành viên: Quốc;Bảo;Tân
+</p2>
+        <li> <a href="mailto:truongthienquoc.pbc.a2@gmail.com?subject=Yeu%20cau%20ho%20tro%20ve%20san%20pham&body=Xin%20chao%2C%20toi%20can%20ho%20tro%20voi%20" style="color: green; text-decoration: underline;">
+    liên hệ bộ phận hỗ trợ
+</a></a>
+    </footer>
+
+    <!-- JavaScript để xử lý tính năng Accordion và Tìm kiếm -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>
